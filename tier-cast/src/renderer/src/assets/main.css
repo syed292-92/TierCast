@@ -20,7 +20,7 @@ body,
 
 .main {
   flex: 1; /* Takes remaining width on the left */
-  display: flex;
+  display: flex;  
   flex-direction: column;
   min-width: 0;
   border-right: 3px solid #15803d; /* Divider between main and green panel */
